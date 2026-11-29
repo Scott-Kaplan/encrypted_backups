@@ -19,6 +19,7 @@ import {
   ShieldCheck,
   Trash2,
 } from '@lucide/vue'
+import backupMarkUrl from './assets/backup-mark.svg'
 import revisionsText from './revisions.ts?raw'
 import type { UpdateStatus } from './update-types'
 
@@ -111,8 +112,11 @@ async function installAvailableUpdate() {
   <div class="app-shell">
     <aside class="sidebar">
       <div class="brand-lockup">
-        <div class="brand-mark"><ShieldCheck :size="20" :stroke-width="2.2" /></div>
-        <span>Encrypted<br />Backups</span>
+        <img class="brand-mark" :src="backupMarkUrl" alt="" aria-hidden="true" />
+        <div class="brand-copy">
+          <strong>Encrypted Backups</strong>
+          <span>Your backup workspace</span>
+        </div>
       </div>
 
       <div class="device-switcher">
